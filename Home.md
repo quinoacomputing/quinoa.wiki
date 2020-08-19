@@ -1,1 +1,1 @@
-See https://quinoacoputing.org for documentation.
+See https://quinoacomputing.org for documentation.
